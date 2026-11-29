@@ -1,0 +1,594 @@
+{
+  "DATA": {
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Assassins-Creed-Black-Flag-PS4.pkg": {
+      "title_id": "CUSA00009",
+      "region": "EUR",
+      "name": "Assassin's Creed IV Black Flag",
+      "size": 6762000000,
+      "version": "1.04",
+      "release": "10-29-2013",
+      "min_fw": "5.05",
+      "cover_url": "https://www.superpsx.com/wp-content/uploads/2018/10/Assassins-Creed-4-Black-Flag-Freedom-Cry-PS4-PKG.webp"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Bendy-and-The-Dark-Revival-PS4.pkg": {
+      "title_id": "CUSA38355",
+      "region": "EUR",
+      "name": "Bendy and The Dark Revival",
+      "size": 3939893248,
+      "version": "1.00",
+      "release": "11-15-2022",
+      "min_fw": "9.50",
+      "cover_url": "https://www.superpsx.com/wp-content/uploads/2025/07/Bendy-and-the-Dark-Revival-PS4-PKG-585x729.webp"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Battle-Stadium-DON-PS4.pkg": {
+      "title_id": "SLPS2567",
+      "region": "JAP",
+      "name": "Battle Stadium D.O.N (PS4 Port)",
+      "size": 279969792,
+      "version": "1.00",
+      "release": "07-20-2006",
+      "min_fw": "5.05",
+      "cover_url": "https://1.bp.blogspot.com/-E_wcMvW6IgQ/YrU1sgoeY4I/AAAAAAAAJ-U/z4dKqZOMsRkJVQTBeMNqpAe0mH6Hk8HZQCNcBGAsYHQ/s0/31.jpg"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Call-of-Duty-Black-Ops-PS4.pkg": {
+      "title_id": "CUSA57547",
+      "region": "USA",
+      "name": "Call of Duty: Black Ops",
+      "size": 8000000000,
+      "version": "1.00",
+      "release": "11-09-2010",
+      "min_fw": "5.05",
+      "cover_url": "https://cdn.awsli.com.br/2500x2500/2992/2992030/produto/402080720/f9dde080bd274e11839f563f920736d6-xadxn70z4x.png"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Call-of-Duty-Black-Ops-II-PS4.pkg": {
+      "title_id": "CUSA57548",
+      "region": "USA",
+      "name": "Call of Duty: Black Ops II",
+      "size": 16000000000,
+      "version": "1.10",
+      "release": "11-13-2012",
+      "min_fw": "5.05",
+      "cover_url": "https://cdn.awsli.com.br/2500x2500/2835/2835417/produto/402172575/ad1c621ca4fb41b0baa377f777315013-16yqavrrf9.png"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Call-of-Duty-Black-Ops-III-PS4.pkg": {
+      "title_id": "CUSA03004",
+      "region": "USA",
+      "name": "Call of Duty: Black Ops III",
+      "size": 50000000000,
+      "version": "1.00",
+      "release": "11-06-2015",
+      "min_fw": "5.05",
+      "cover_url": "https://m.media-amazon.com/images/I/615S2VgX71L._AC_UF1000,1000_QL80_.jpg"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Call-of-Duty-Ghosts-PS4.pkg": {
+      "title_id": "CUSA00018",
+      "region": "USA",
+      "name": "Call of Duty Ghosts",
+      "size": 16000000000,
+      "version": "1.00",
+      "release": "11-13-2012",
+      "min_fw": "5.05",
+      "cover_url": "https://www.superpsx.com/wp-content/uploads/2018/05/Call-of-Duty-Ghosts-PS4-PKG.webp"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Call-of-Duty-Modern-Warfare-PS4.pkg": {
+      "title_id": "CUSA08829",
+      "region": "USA",
+      "name": "Call of Duty Modern Warfare",
+      "size": 100000000000,
+      "version": "1.00",
+      "release": "10-25-2019",
+      "min_fw": "5.05",
+      "cover_url": "https://cdn.awsli.com.br/2500x2500/2835/2835417/produto/354715354/cmw1-ps4-tncissot36.png"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Celeste-PS4.pkg": {
+      "title_id": "CUSA11302",
+      "region": "USA",
+      "name": "Celeste",
+      "size": 1424752640,
+      "version": "1.05",
+      "release": "01-25-2018",
+      "min_fw": "5.05",
+      "cover_url": "https://www.superpsx.com/wp-content/uploads/2024/09/Celeste-PS4-PKG.webp"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/%5BSPSX%5D-DELTARUNE-CUSA52463-JAPAN-v1.00-%289.00%2B%29-PS4.pkg": {
+      "title_id": "CUSA52463",
+      "region": "JAP",
+      "name": "Deltarune",
+      "size": 514850816,
+      "version": "1.00",
+      "release": "10-31-2025",
+      "min_fw": "9.00",
+      "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBiW6c_eDWvZDv2tlUkc8QeFcpVnTAJu9dL2Ka3dM3E7CNJdU4xe3XMTor&s=10"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/DreamWorks-All-Star-Kart-Racing-PS4.pkg": {
+      "title_id": "CUSA42498",
+      "region": "JAP",
+      "name": "DreamWorks All Star Kart Racing PS4",
+      "size": 6246625280,
+      "version": "1.00",
+      "release": "10-31-2025",
+      "min_fw": "9.00",
+      "cover_url": "https://media.gamestop.com/i/gamestop/20007625-670822cd"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Elden-Ring-Shadow-of-the-Erdtree-PS4.pkg": {
+      "title_id": "CUSA18723",
+      "region": "EUR",
+      "name": "Elden Ring: Shadow of the Erdtree",
+      "size": 33930000000,
+      "version": "1.00",
+      "release": "06-21-2024",
+      "min_fw": "9.00",
+      "cover_url": "https://cdn.awsli.com.br/600x1000/1634/1634877/produto/322701150/captura-de-tela-2024-12-02-a-s-23-04-46-n7q5kv32xs.png"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/FIFA-23-PS4.pkg": {
+      "title_id": "CUSA31873",
+      "region": "EUR",
+      "name": "FIFA 23",
+      "size": 45000000000,
+      "version": "1.00",
+      "release": "09-30-2022",
+      "min_fw": "9.00",
+      "cover_url": "https://www.superpsx.com/wp-content/uploads/2024/09/EA-SPORTS_-FIFA-23-PS4-PKG.webp"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Fatal.Frame.Maiden.of.Black.Water-CUSA28986-USA-Game-(8.50%2B)-PS4.pkg": {
+      "title_id": "CUSA28986",
+      "region": "USA",
+      "name": "Fatal Frame: Maiden of Black Water",
+      "size": 11166914969,
+      "version": "1.00",
+      "release": "09-30-2022",
+      "min_fw": "9.00",
+      "cover_url": "https://www.superpsx.com/wp-content/uploads/2024/09/FATAL-FRAME_-Maiden-of-Black-Water-PS4-PKG-240x300.webp"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/GigaBash-PS4.pkg": {
+      "title_id": "CUSA30051",
+      "region": "USA",
+      "name": "GigaBash",
+      "size": 4500000000,
+      "version": "1.00",
+      "release": "08-05-2022",
+      "min_fw": "5.05",
+      "cover_url": "https://i5.walmartimages.com/seo/Gigabash-for-PlayStation-4-Limited-Run-543_92b8dbd7-449e-485d-a593-89837502ce03.92d06624690cce2b842ce3510174ea66.jpeg"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/God-Of-War-PS2–PS4-Ported.pkg": {
+      "title_id": "SCUS97399",
+      "region": "USA",
+      "name": "God of War: PS4 Ported",
+      "size": 3768028103,
+      "version": "1.00",
+      "release": "08-05-2022",
+      "min_fw": "5.05",
+      "cover_url": "https://upload.wikimedia.org/wikipedia/en/b/b5/God_of_War_%282005%29_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Gran-Turismo-Sport-PS4.pkg": {
+      "title_id": "CUSA02168",
+      "region": "USA",
+      "name": "Gran Turismo Sport",
+      "size": 44989311590,
+      "version": "1.00",
+      "release": "08-05-2022",
+      "min_fw": "5.05",
+      "cover_url": "https://cdn.awsli.com.br/600x450/2719/2719500/produto/258329291/gran-turismo-sport-ps4-digital-3ea21676-zo4dcln9pk.jpg"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/GTA-5-PS4.pkg": {
+      "title_id": "CUSA00419",
+      "region": "USA",
+      "name": "GTA V",
+      "size": 46923472896,
+      "version": "1.00",
+      "release": "08-05-2022",
+      "min_fw": "5.05",
+      "cover_url": "https://m.media-amazon.com/images/I/81htlTqEckL._AC_UF1000,1000_QL80_.jpg"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/GTA-Trilogy-Definitive-Edition-PS4.pkg": {
+      "title_id": "CUSA29729",
+      "region": "USA",
+      "name": "GTA Trilogy Definitive Edition",
+      "size": 5357875200,
+      "version": "1.00",
+      "release": "08-05-2022",
+      "min_fw": "5.05",
+      "cover_url": "https://m.media-amazon.com/images/I/61a266-ERyL._AC_UF1000,1000_QL80_.jpg"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Hollow-Knight-Voidheart-PS4.pkg": {
+      "title_id": "CUSA13632",
+      "region": "EUR",
+      "name": "Hollow Knight: Voidheart Edition",
+      "size": 15441985536,
+      "version": "1.00",
+      "release": "09-25-2018",
+      "min_fw": "5.05",
+      "cover_url": "https://ngcpgames.com.br/cdn/shop/files/hollow-ps4-x88o4xy6w4.png?v=1792204529&width=640"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Persona.5.Royal-CUSA17419-EUR-Game-PS4.pkg": {
+      "title_id": "CUSA17419",
+      "region": "USA",
+      "name": "Persona 5 Royal",
+      "size": 40691277824,
+      "version": "1.00",
+      "release": "12-15-2022",
+      "min_fw": "9.00",
+      "cover_url": "https://www.superpsx.com/wp-content/uploads/2024/09/Persona-5-Royal-PS4-PKG.webp"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Poppy-Playtime-Chapter-1-PS4.pkg": {
+      "title_id": "CUSA46876",
+      "region": "USA",
+      "name": "Poppy Playtime: Chapter 1",
+      "size": 2500000000,
+      "version": "1.00",
+      "release": "12-15-2022",
+      "min_fw": "9.00",
+      "cover_url": "https://www.superpsx.com/wp-content/uploads/2026/02/Poppy-Playtime-Chapter-1-PS4-PKG-241x300.webp"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Poppy-Playtime-Chapter-2-PS4.pkg": {
+      "title_id": "CUSA47693",
+      "region": "USA",
+      "name": "Poppy Playtime: Chapter 2",
+      "size": 8180000000,
+      "version": "1.00",
+      "release": "2023",
+      "min_fw": "9.00",
+      "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLW6LH4yulFCyI_FoBNapRH3PZA9DFljFx8V-x7jhYCg&s=10"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Poppy-Playtime-Chapter-3-PS4.pkg": {
+      "title_id": "CUSA48310",
+      "region": "USA",
+      "name": "Poppy Playtime: Chapter 3",
+      "size": 8610000000,
+      "version": "1.00",
+      "release": "2024",
+      "min_fw": "9.00",
+      "cover_url": "https://acdn-us.mitiendanube.com/stores/001/482/801/products/comprar-capitulo-3-ps4-digital-original-b7a10ae66f36bf008b17467392826651-640-0.webp"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Poppy-Playtime-Chapter-4-PS4.pkg": {
+      "title_id": "CUSA50360",
+      "region": "USA",
+      "name": "Poppy Playtime: Chapter 4",
+      "size": 4900000000,
+      "version": "1.00",
+      "release": "2025",
+      "min_fw": "9.00",
+      "cover_url": "https://cdn.awsli.com.br/600x450/2719/2719500/produto/359428952/1021-yds88tjb6t.jpg"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Poppy-Playtime-Chapter-5-PS4.pkg": {
+      "title_id": "CUSA58713",
+      "region": "USA",
+      "name": "Poppy Playtime: Chapter 5",
+      "size": 10300000000,
+      "version": "1.00",
+      "release": "2026",
+      "min_fw": "9.00",
+      "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvkqOVzxNTqs1Rj_kdGPz6UTfwKf75OTanrLEe5TIp_7kZHSRGsF83_mdt&s=10"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Stardew-Valley-PS4.pkg": {
+      "title_id": "CUSA06840",
+      "region": "USA",
+      "name": "Stardew Valley",
+      "size": 358088704,
+      "version": "1.62",
+      "release": "11-15-2016",
+      "min_fw": "5.05",
+      "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkfTn1_DN4ptSaaoCW2wl48aFzfFcFNWpB8Han5GxcoFG_1rCLBAmqYA1g&s=10"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Subnautica-PS4.pkg": {
+      "title_id": "CUSA13529",
+      "region": "USA",
+      "name": "Subnautica",
+      "size": 2905407488,
+      "version": "1.21",
+      "release": "12-04-2018",
+      "min_fw": "5.05",
+      "cover_url": "https://m.media-amazon.com/images/I/61U9XQ+K6LL._AC_UF1000,1000_QL80_.jpg"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/INSIDE-PS4.pkg": {
+      "title_id": "CUSA02754",
+      "region": "EUR",
+      "name": "Inside",
+      "size": 1181286400,
+      "version": "1.01",
+      "release": "06-29-2016",
+      "min_fw": "5.05",
+      "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtVn1bYbJWAiyGHZo7fRRDQqRUbA4gEBawfDffgep063ccnlsymlObNRQ&s=10"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Inside-My-Radio-PS4.pkg": {
+      "title_id": "CUSA03871",
+      "region": "USA",
+      "name": "Inside My Radio",
+      "size": 961937408,
+      "version": "1.00",
+      "release": "11-17-2015",
+      "min_fw": "5.05",
+      "cover_url": "https://www.superpsx.com/wp-content/uploads/2024/09/Inside-My-Radio-PS4-PKG.webp"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Inscryption-PS4.pkg": {
+      "title_id": "CUSA32884",
+      "region": "EUR",
+      "name": "Inscryption",
+      "size": 2387148800,
+      "version": "1.02",
+      "release": "08-30-2022",
+      "min_fw": "5.05",
+      "cover_url": "https://cdn.awsli.com.br/300x300/2835/2835417/produto/354715770/inscryption-ps4midia-digital-30164946-6maurwkruc.jpg"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Injustice-2-PS4.pkg": {
+      "title_id": "CUSA10688",
+      "region": "EUR",
+      "name": "Injustice 2",
+      "size": 27393654784,
+      "version": "1.04",
+      "release": "05-16-2017",
+      "min_fw": "5.05",
+      "cover_url": "https://cdn.awsli.com.br/2500x2500/2835/2835417/produto/354713187/injus-c15r9m8v5s.png"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/It-Takes-Two-PS4.pkg": {
+      "title_id": "CUSA16746",
+      "region": "EUR",
+      "name": "It Takes Two",
+      "size": 36243636224,
+      "version": "1.03",
+      "release": "03-26-2021",
+      "min_fw": "5.05",
+      "cover_url": "https://ngcpgames.com.br/cdn/shop/files/it-takes-ps4-2hg8fksbcs.png?v=1792204790"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Jump-Force-PS4.pkg": {
+      "title_id": "CUSA11638",
+      "region": "EUR",
+      "name": "Jump Force",
+      "size": 14200000000,
+      "version": "3.03",
+      "release": "02-15-2019",
+      "min_fw": "5.05",
+      "cover_url": "https://www.superpsx.com/wp-content/uploads/2020/07/Jump-Force-PS4-PKG.webp"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Lego-The-Hobbit-PS4.pkg": {
+      "title_id": "CUSA00355",
+      "region": "EUR",
+      "name": "Lego The Hobbit",
+      "size": 8943633006,
+      "version": "3.03",
+      "release": "02-15-2019",
+      "min_fw": "5.05",
+      "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQgOlKdd7BHER_cVhDryP2kPyn2cUkAlDMiEI9jFFyxA&s=10"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Street-Fighter-IV-PS4.pkg": {
+      "title_id": "CUSA01839",
+      "region": "EUR",
+      "name": "Street Fighter IV",
+      "size": 8547663872,
+      "version": "1.07",
+      "release": "02-17-2015",
+      "min_fw": "5.05",
+      "cover_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/21660/header.jpg?t=1644282876"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Skyrim-Special-Edition.pkg": {
+      "title_id": "CUSA05333",
+      "region": "EUR",
+      "name": "The Elder Scrolls V: Skyrim Special Edition",
+      "size": 31880491008,
+      "version": "1.00",
+      "release": "10-28-2016",
+      "min_fw": "5.05",
+      "cover_url": "https://m.media-amazon.com/images/I/81GA31qG2QL._AC_UF1000,1000_QL80_.jpg"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/The-King-of-Fighters-2002-Unlimited-Match-PS4.pkg": {
+      "title_id": "CUSA18001",
+      "region": "USA",
+      "name": "The King of Fighters 2002 Unlimited Match",
+      "size": 588800000,
+      "version": "1.00",
+      "release": "05-07-2019",
+      "min_fw": "5.05",
+      "cover_url": "https://m.media-amazon.com/images/I/810Uq8Qr+SL._AC_UF1000,1000_QL80_.jpg"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/The-King-of-Fighters-XIII-Global-Match-PS4.pkg": {
+      "title_id": "CUSA33276",
+      "region": "USA",
+      "name": "The King of Fighters XIII Global Match",
+      "size": 2500000000,
+      "version": "1.00",
+      "release": "11-16-2023",
+      "min_fw": "5.05",
+      "cover_url": "https://www.superpsx.com/wp-content/uploads/2024/09/THE-KING-OF-FIGHTERS-XIII-GLOBAL-MATCH-PS4-PKG.webp"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Marvels-Spider-Man-PS4.pkg": {
+      "title_id": "CUSA02299",
+      "region": "USA",
+      "name": "Marvel's Spider-Man",
+      "size": 63854608384,
+      "version": "1.19",
+      "release": "09-07-2018",
+      "min_fw": "6.72",
+      "cover_url": "https://cdn.awsli.com.br/800x800/53/53761/produto/29815822/4677d91514.jpg"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Marvels-Spider-Man-Miles-Morales-PS4.pkg": {
+      "title_id": "CUSA17776",
+      "region": "USA",
+      "name": "Marvels Spider Man Miles Morales",
+      "size": 63854608384,
+      "version": "1.19",
+      "release": "09-07-2018",
+      "min_fw": "6.72",
+      "cover_url": "https://www.superpsx.com/wp-content/uploads/2024/03/Marvels-Spider-Man-Miles-Morales-PS4-PKG.webp"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/NBA-2K25.pkg": {
+      "title_id": "CUSA48139",
+      "region": "EUR",
+      "name": "NBA 2K25",
+      "size": 47426961408,
+      "version": "1.05",
+      "release": "09-06-2024",
+      "min_fw": "9.00",
+      "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9r2fhX1ZFm5chFKbXxIoneHyQ9VMnGvoLmXWb-lZ8qDrGQgINIhY7HZo&s=10"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/NBA-2K26-PS4-PS4.pkg": {
+      "title_id": "CUSA54085",
+      "region": "EUR",
+      "name": "NBA 2K26",
+      "size": 47426961408,
+      "version": "1.05",
+      "release": "09-06-2024",
+      "min_fw": "9.00",
+      "cover_url": "https://www.superpsx.com/wp-content/uploads/2025/09/NBA-2K26-PS4-PKG.webp"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Need-for-Speed-Heat-PS4.pkg": {
+      "title_id": "CUSA15090",
+      "region": "EUR",
+      "name": "Need for Speed Heat",
+      "size": 27487790694,
+      "version": "1.05",
+      "release": "09-06-2024",
+      "min_fw": "9.00",
+      "cover_url": "https://cdn.awsli.com.br/2500x2500/53/53761/produto/42639398/a36e41707d.jpg"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Need-for-Speed-Hot-Pursuit-Remastered-PS4.pkg": {
+      "title_id": "CUSA23264",
+      "region": "EUR",
+      "name": "Need for Speed Hot Pursuit Remastered",
+      "size": 23944411054,
+      "version": "1.05",
+      "release": "09-06-2024",
+      "min_fw": "9.00",
+      "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3nfbFXMzx2KEVRPZD5edqO9xawo5484S0rKHcynS9WiEVSYs4HkKpcSym&s=10"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Need-for-Speed-Payback-Deluxe-Edition-PS4.pkg": {
+      "title_id": "CUSA05999",
+      "region": "EUR",
+      "name": "Need for Speed Payback Deluxe Edition",
+      "size": 20186359275,
+      "version": "1.05",
+      "release": "09-06-2024",
+      "min_fw": "9.00",
+      "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7WQdE4a3sCKvJxPqcYm46y_2GibmQsQaQcj5FfseGGY9LC9uWp4V7ekc&s=10"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Need-for-Speed-Rivals-PS4.pkg": {
+      "title_id": "CUSA00168",
+      "region": "EUR",
+      "name": "Need for Speed Rivals",
+      "size": 14602892042,
+      "version": "1.05",
+      "release": "09-06-2024",
+      "min_fw": "9.00",
+      "cover_url": "https://s.pacn.ws/1/p/l9/need-for-speed-rivals-complete-edition-382651.16.jpg?v=qeuaa8"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Onimusha-Dawn-of-Dreams-PS4.pkg": {
+      "title_id": "CUSA59567",
+      "region": "EUR",
+      "name": "Onimusha Dawn of Dreams",
+      "size": 24266544538,
+      "version": "1.05",
+      "release": "09-06-2024",
+      "min_fw": "9.00",
+      "cover_url": "https://raw.githubusercontent.com/Zer0G0ld/Zer0-Store/refs/heads/main/src/assets/Onimusha-Dawn-of-Dreams-PS4-PKG.jpg"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Red-Dead-Redemption-PS4.pkg": {
+      "title_id": "CUSA36843",
+      "region": "EUR",
+      "name": "Red Dead Redemption",
+      "size": 10146883174,
+      "version": "1.05",
+      "release": "09-06-2024",
+      "min_fw": "9.00",
+      "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSftsTuNTL8C01c9ZFoHRyVSw7q2Pc6_hooI-Hcf9n73P0WiL6LbrsZceqV&s=10"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Red-Dead-Redemption-2-PS4.pkg": {
+      "title_id": "CUSA08519",
+      "region": "EUR",
+      "name": "Red Dead Redemption 2",
+      "size": 94702331290,
+      "version": "1.05",
+      "release": "09-06-2024",
+      "min_fw": "9.00",
+      "cover_url": "https://m.media-amazon.com/images/I/71XrxGqPosL._AC_SX569_.jpg"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Star-Wars-Jedi-Knight-Jedi-Academy-PS4.pkg": {
+      "title_id": "CUSA17820",
+      "region": "EUR",
+      "name": "Star Wars Jedi Knight Jedi Academy",
+      "size": 1342177280,
+      "version": "1.05",
+      "release": "09-06-2024",
+      "min_fw": "9.00",
+      "cover_url": "https://http2.mlstatic.com/D_NQ_NP_955028-MLB108028020066_032026-O.webp"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Black-PC-Port-PTBR.rar": {
+      "title_id": "PC-001",
+      "region": "PC",
+      "name": "Black (PC Port) - Traduzido PT-BR",
+      "size": 1342177280,
+      "version": "1.00",
+      "release": "2024",
+      "min_fw": "0",
+      "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1pPI3FQ8VIxmrwHXHWWifONJj_2gdeSnWGRG3u6Zs81zcSUq63kKh4yo&s=10"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Borderlands-2-Game-of-The-Year-Edition-PS3.iso": {
+      "title_id": "BLES01685",
+      "region": "EUR",
+      "name": "Borderlands 2 Game of the Year Edition [PS3]",
+      "size": 15000000000,
+      "version": "1.00",
+      "release": "10-11-2013",
+      "min_fw": "4.21",
+      "cover_url": "https://www.superpsx.com/wp-content/uploads/2025/01/Borderlands-2-Game-of-The-Year-Edition-PS3.webp"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/GOW-PSP-COLLECTION-PT-BR-PC.rar": {
+      "title_id": "PC-GOW-PSP",
+      "region": "PC",
+      "name": "God of War: Ghost of Sparta + Chains of Olympus (PT-BR)",
+      "size": 8000000000,
+      "version": "1.00",
+      "release": "2024",
+      "min_fw": "0",
+      "cover_url": "https://i0.wp.com/www.guiadoed.com.br/wp-content/uploads/2021/04/God-of-War-Origins.jpg?fit=502%2C458&ssl=1"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/GOW-3-REMASTERIZADO-NATIVO-PC.rar": {
+      "title_id": "PC-GOW3",
+      "region": "PC",
+      "name": "God of War 3 Remastered (Nativo PC)",
+      "size": 40000000000,
+      "version": "1.00",
+      "release": "2024",
+      "min_fw": "0",
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/2917/lVPrvW9AyMplvmdXsJmcHoLz.png"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Shadow-of-the-Colossus-Remake-NATIVO-PC.rar": {
+      "title_id": "PC-SOTC",
+      "region": "PC",
+      "name": "Shadow of the Colossus Remake (Nativo PC)",
+      "size": 15000000000,
+      "version": "1.00",
+      "release": "2024",
+      "min_fw": "0",
+      "cover_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/2823/13c4K2rs7knjs7aMjTAL4mib.png"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Uncharted.3.Drake's.Deception-GOTY-PS3.iso": {
+      "title_id": "BCES-01664",
+      "region": "EUR",
+      "name": "Uncharted 3: Drake's Deception (GOTY) [PS3]",
+      "size": 45800000000,
+      "version": "1.00",
+      "release": "11-01-2011",
+      "min_fw": "3.55",
+      "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxMvlFXOPc4HAvldv0yUu6hGY_O8oe4Fl60K2lutYDQFZgGlCfnUa09Vdy&s=10"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Bendy-Lone-Wolf-PS5.pkg": {
+      "title_id": "CUSA38356",
+      "region": "EUR",
+      "name": "Bendy: Lone Wolf [PS5]",
+      "size": 2500000000,
+      "version": "1.00",
+      "release": "2026",
+      "min_fw": "9.00",
+      "cover_url": "https://cdn.awsli.com.br/2500x2500/2992/2992030/produto/400714775/a6fa3171e8104cbc8f9a367bd66628e3-grh54k7w6b.png"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/The-Incredible-Hulk-PS2_PS4-Ported.pkg": {
+      "title_id": "CUSA99901",
+      "region": "USA",
+      "name": "The Incredible Hulk (PS4 Ported)",
+      "size": 2590000000,
+      "version": "1.00",
+      "release": "2026",
+      "min_fw": "5.05",
+      "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAM4GXQBFuCk50icuc_WLlhwcTV5IPp_Y1siGeY3I-9pzBDHaz757JsMY&s=10"
+    }
+  }
+}
